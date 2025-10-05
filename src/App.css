@@ -1,0 +1,29 @@
+/* src/App.css */
+
+/* Add a smooth transition to the card hover effect */
+.blog-card-hover {
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+}
+
+/* Make the card lift up and have a more prominent shadow on hover */
+.blog-card-hover:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Customize NavLink styling in the header */
+.navbar .nav-link {
+    padding: 0.5rem 1rem;
+    color: rgba(255, 255, 255, 0.7);
+    transition: color 0.2s ease-in-out;
+}
+
+.navbar .nav-link:hover {
+    color: rgba(255, 255, 255, 1);
+}
+
+/* Ensure the brand name is slightly bolder */
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
